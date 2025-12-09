@@ -45,21 +45,6 @@ export function Contact() {
                 </a>
             </Button>
         </div>
-
-        <div className="max-w-md mx-auto bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
-             <h3 className="text-xl font-semibold mb-4 text-white">Suscríbase a nuestro boletín</h3>
-             <p className="text-sm text-primary-foreground/70 mb-4">Reciba noticias y actualizaciones contables.</p>
-             <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
-                <input 
-                    type="email" 
-                    placeholder="Su correo electrónico" 
-                    className="flex-1 px-4 py-2 rounded-lg bg-white/20 border-transparent placeholder:text-white/50 text-white focus:outline-none focus:ring-2 focus:ring-white/50"
-                />
-                <Button type="submit" className="bg-white text-primary hover:bg-slate-100 font-semibold">
-                    Suscribirse
-                </Button>
-             </form>
-        </div>
       </div>
     </section>
   )
